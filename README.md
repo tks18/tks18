@@ -2,28 +2,18 @@
 
 # Shan.tk 👋
 
-### Sudharshan TK · Chartered Accountant × Data & Software Engineer
+### Sudharshan TK · Chartered Accountant × Data Engineer × Software Builder
 
 **Finance → Data → Systems → Decisions**
 
-I build local-first systems that turn messy financial and operational evidence into  
-**reconciled state, reliable data infrastructure, and decision-ready analytics**.
+I build systems that turn messy financial and operational evidence into
+**reconciled state, reusable data infrastructure, analytical products, and decision-ready outputs**.
 
 <a href="https://linkedin.com/in/sudharshan-tk"><img src="https://img.shields.io/badge/LinkedIn-Sudharshan_TK-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/tks18"><img src="https://img.shields.io/badge/GitHub-tks18-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://github.com/PyQuery-HQ"><img src="https://img.shields.io/badge/PyQuery-HQ-3776AB?style=flat-square&logo=python&logoColor=white" alt="PyQuery HQ"></a>
-<a href="https://github.com/tks18/personal-finance-etl"><img src="https://img.shields.io/badge/Personal_Finance_ETL-Flagship-2F855A?style=flat-square&logo=duckdb&logoColor=white" alt="Personal Finance ETL"></a>
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars">
-<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=111111" alt="DuckDB">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111" alt="Power BI">
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111" alt="React">
+<a href="https://github.com/tks18/personal-finance-etl"><img src="https://img.shields.io/badge/PFETL-Core-2F855A?style=flat-square&logo=duckdb&logoColor=white" alt="PFETL Core"></a>
+<a href="https://github.com/tks18/pfetl-analytics-studio"><img src="https://img.shields.io/badge/PFETL-Analytics_Studio-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="PFETL Analytics Studio"></a>
 
 </div>
 
@@ -33,15 +23,9 @@ I build local-first systems that turn messy financial and operational evidence i
 
 I started with the web, moved into full-stack products, found Python through analytics, then kept following the data until scripts became pipelines and pipelines became systems.
 
-In parallel, Chartered Accountancy kept teaching me to ask annoying-but-useful questions:
+Chartered Accountancy kept supplying the annoying-but-useful questions:
 
 > **Where did this number come from? What evidence supports it? Does it reconcile? What changed? Can I explain it later?**
-
-Eventually finance and engineering stopped being separate tracks.
-
-*Appo dhaan main picture start aachu.* 🔥
-
-I like to think the progression has a little **Thalaivar entry energy**: the setup looks reasonable, the background score slowly gets louder, and suddenly the side project has a Control Plane.
 
 ```mermaid
 flowchart LR
@@ -49,8 +33,8 @@ flowchart LR
     ANA["Analytics<br/>Excel · Power BI · Python"]
     DATA["Data Engineering<br/>Polars · SQL · ETL"]
     SYS["Software Systems<br/>Architecture · Reliability"]
-    FIN["Finance × Engineering<br/>Quant · Tax · FIRE · BI"]
-    PF["💸 Personal Finance ETL"]
+    FIN["Finance × Engineering<br/>Accounting · Quant · Tax · FIRE"]
+    PF["PFETL Ecosystem<br/>Core + Analytics Studio"]
 
     WEB --> ANA --> DATA --> SYS --> FIN --> PF
     CA["Chartered Accountancy<br/>Accounting · Tax · Controls"] --> FIN
@@ -58,13 +42,13 @@ flowchart LR
 
 <div align="center">
 
-**Build products → engineer data → model semantics → reconstruct financial truth → support decisions.**
+**Build products → engineer data → model semantics → reconstruct truth → explain decisions.**
 
 </div>
 
 ---
 
-## 🚀 The projects that got out of hand
+## ⚛️ Flagship · The PFETL ecosystem
 
 <table>
 <tr>
@@ -72,201 +56,163 @@ flowchart LR
 
 ### 💸 [Personal Finance ETL](https://github.com/tks18/personal-finance-etl)
 
-**The side project that forgot it was a side project.**
+**The financial truth engine.**
 
-I wanted one reliable view of my finances.
+Local-first financial systems engineering across household finance, investment accounting, FIFO, reconciliation, multi-currency performance, tax, wealth, and FIRE.
 
-An unreasonable number of commits later, I somehow had a local-first personal financial systems platform spanning household finance, investment accounting, broker reconciliation, multi-currency analytics, tax evidence, wealth, FIRE, Power BI, CLI, and Desktop.
+`Python` · `Polars` · `DuckDB` · `SQLite` · `XIRR` · `Monte Carlo`
 
-`Python` · `Polars` · `DuckDB` · `SQLite` · `Power BI`
+**20 Bronze · 24 Silver · 22 Gold** with a Control Plane, structured observability, recovery, CLI, and CustomTkinter operator console.
 
-**Finance**  
-`FIFO` · `XIRR` · `FX Attribution` · `Tax` · `Wealth` · `Monte Carlo FIRE`
+> **What is financially true, and can I prove how I got there?**
 
-**Engineering**  
-`ETL` · `Data Contracts` · `Lineage` · `Typed Architecture` · `Recovery` · `Observability`
-
-**Product**  
-`CLI` · `Desktop` · `Power BI` · `PyPI`
-
-Somewhere around the SQLite Control Plane, I accepted that this was no longer a budgeting script. 😂
-
-*Simple-ah start pannadhu... konjam mass-ah poiduchu.* 🔥
-
-**[Repo](https://github.com/tks18/personal-finance-etl) · [Engineering Portal](https://tks18.github.io/personal-finance-etl/) · [Wiki](https://github.com/tks18/personal-finance-etl/wiki) · [PyPI](https://pypi.org/project/personal-finance-etl/)**
+[Repository](https://github.com/tks18/personal-finance-etl) · [PyPI](https://pypi.org/project/personal-finance-etl/)
 
 </td>
+<td width="50%" valign="top">
+
+### 📊 [PFETL Analytics Studio](https://github.com/tks18/pfetl-analytics-studio)
+
+**The analytical control room.**
+
+Read-only analytics over PFETL truth, spanning Household, Wealth, Investments, Tax, FIRE, operational forensics, guided exploration, SQL, and reporting.
+
+`NiceGUI` · `Plotly` · `DuckDB` · `82-Surface Atlas` · `15 Reports`
+
+Includes 100+ visualization builders, streaming exports, PDF/PPTX/XLSX output, and a Windows tray lifecycle.
+
+> **What does that truth mean, and how do I explore, explain, and report it?**
+
+[Repository](https://github.com/tks18/pfetl-analytics-studio) · [PyPI](https://pypi.org/project/pfetl-analytics-studio/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**Financial evidence → canonical truth → analytical meaning → visual explanation → decisions → reporting**
+
+</div>
+
+Somewhere between FIFO reconstruction and a system-tray analytics server, the budgeting side project officially lost the plot. 😂
+
+---
+
+## 🚀 Selected systems
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚡ [PyQuery](https://github.com/PyQuery-HQ)
 
-**Power Query instincts. Python-native machinery.**
+Python-native data execution systems built around reusable transformation machinery rather than one-off scripts.
 
-I liked the transformation model. I also wanted Python, Polars, typed contracts, reusable execution, and fewer mysterious workbook rituals.
+`Polars` · `Typed` · `Lazy Execution` · `CLI` · `UI` · `API` · `SDK`
 
-So PyQuery grew from workflow automation into reusable local-first data infrastructure.
-
-If PFETL is my **Thalaivar-scale escalation arc**, PyQuery is the **Aandavar side of the brain**: keep experimenting with form, keep changing genres, keep asking whether the machinery itself can become the interesting part. 🎬
-
-`Polars` · `Lazy Execution` · `Plugins` · `CLI` · `UI` · `API` · `SDK`
-
-I prefer extracting reusable machinery from real workflows over collecting one-off scripts until the folder needs therapy.
-
-**[HQ](https://github.com/PyQuery-HQ) · [Core](https://github.com/PyQuery-HQ/pyquery-core) · [Legacy](https://github.com/PyQuery-HQ/pyquery-legacy)**
+[PyQuery HQ](https://github.com/PyQuery-HQ) · [Core](https://github.com/PyQuery-HQ/pyquery-core)
 
 </td>
-</tr>
-</table>
-
----
-
-## 🧩 Other things I built
-
-<table>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧠 [pbi-to-sql](https://github.com/tks18/pbi-to-sql)
 
-**Power BI semantics → relational state → local AI**
+Power BI semantics reconstructed into relational SQL with local semantic/RAG capabilities.
 
-I reconstruct Power BI semantic models in SQL, then make that metadata useful for local semantic and RAG workflows.
-
-`TMDL` · `SQLite` · `LangChain` · `Ollama`
+`TMDL` · `SQLite` · `LangChain` · `Ollama` · `RAG`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📊 [xlwings-excel-api](https://github.com/tks18/xlwings-excel-api)
 
-**Python engineering where the users actually are.**
-
-A modular Python × Excel × VBA framework for UDFs, query helpers, Power Query functions, and reusable analytics utilities.
+Python engineering inside real Excel workflows: UDFs, query helpers, Power Query functions, and reusable analytics utilities.
 
 `Python` · `xlwings` · `VBA` · `Power Query`
 
-Sometimes the correct enterprise architecture really does begin with: **the users are in Excel.**
-
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧪 [Shan's Dataverse](https://github.com/tks18/streamlit-synthetic-data)
 
-**Analytics engineering turned into a product.**
-
-A configurable synthetic-data workbench for finance and operations POCs, dashboard testing, modelling, and prototyping without exposing real client data.
+Interactive synthetic-data tooling for finance and operations POCs, modelling, dashboard testing, and prototyping.
 
 `Streamlit` · `Schema Builder` · `Vectorized Formulas` · `AST Validation`
 
 </td>
-<td width="50%" valign="top">
-
-### 🧠 [open-memory-lane](https://github.com/tks18/open-memory-lane)
-
-**A privacy-first systems side quest.**
-
-My local, memory-conscious take on Windows Recall built around multimedia processing and resource constraints.
-
-`Python` · `OpenCV` · `FFmpeg` · `SQLite`
-
-My screenshots do not need a world tour either.
-
-</td>
 </tr>
 </table>
 
-<sub>Also in the analytics-tooling lane: <a href="https://github.com/tks18/xl-pq-handler"><b>xl-pq-handler</b></a>, where I turn Power Query assets into maintainable engineering artifacts instead of mysterious workbook archaeology.</sub>
+**Also building:** [open-memory-lane](https://github.com/tks18/open-memory-lane), a local memory-conscious multimedia system, and [xl-pq-handler](https://github.com/tks18/xl-pq-handler), tooling for managing Power Query assets as engineering artifacts.
 
 ---
 
-## 🌱 The prequels
+## 🌱 Product-engineering roots
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Before data systems became the main plot:
 
-### 🌐 [gindex-v4](https://github.com/tks18/gindex-v4)
+- 🌐 **[gindex-v4](https://github.com/tks18/gindex-v4)** · Vue/Node/MongoDB Google Drive indexing product with authentication, RBAC, media handling, and deployment tooling. **250+ stars · 230+ forks.**
+- 💰 **Finance Manager** · a full-stack personal-finance application built across **400+ commits**: [React/TypeScript frontend](https://github.com/tks18/finance-manager) + [Node/Express/PostgreSQL backend](https://github.com/tks18/finance-manager-backend).
 
-A Vue-based Google Drive indexing product with backend services, authentication, RBAC, MongoDB, media handling, and deployment tooling.
-
-`Vue` · `Node.js` · `MongoDB` · `JWT`
-
-**250+ stars · 230+ forks**
-
-Open-source product engineering before data systems became the main plot.
-
-</td>
-<td width="50%" valign="top">
-
-### 💰 Finance Manager
-
-My earlier full-stack personal-finance application, built across **400+ commits**.
-
-**[Frontend](https://github.com/tks18/finance-manager)** · `React` · `TypeScript` · `Redux`  
-**[Backend](https://github.com/tks18/finance-manager-backend)** · `Node.js` · `Express` · `PostgreSQL`
-
-This was where finance and product engineering first shared a codebase.
-
-Personal Finance ETL is what happened after I kept asking harder questions of the data. 😅
-
-*Idhu prequel. Main padam mela irukku.* 🎬
-
-</td>
-</tr>
-</table>
+That is where product engineering and finance first started sharing the same codebase.
 
 ---
 
-## 🧠 Apparently I have a pattern
+## 🧰 What I build with
 
-**Evidence > vibes.**  
-If two states disagree, I model the disagreement. Making the dashboard prettier is not reconciliation. *Kanakku correct-ah irukkanum boss.* 😌
-
-**Grain before metrics.**  
-A perfect formula over the wrong object is still beautifully wrong.
-
-**Local-first when the data deserves it.**  
-My bank statements do not need a world tour.
-
-**Different problems get different machinery.**  
-Polars, stateful Python, Numba, SQL, BI, and UI all have jobs. I refuse to make one abstraction cosplay as all six.
-
-This is probably the most **Aandavar-coded** part of how I build: I like changing the form when the problem changes instead of forcing every story into the same genre.
-
-**Delete complexity when it stops paying rent.**  
-I enjoy architecture. I do not collect it.
-
-Mass is great. Unnecessary runtime is not. Even the hero needs an editor. 😂
-
----
-
-## 🧰 The toolbox
-
-| Lane | What usually shows up |
+| Area | Toolkit / concepts |
 |---|---|
-| **Finance** | Accounting · controls · tax · FIFO · XIRR · FX · wealth · FIRE |
-| **Data** | Python · Polars · DuckDB · SQLite · SQL · ETL · contracts · lineage |
-| **Analytics** | Power BI · Power Query · Excel · DAX · semantic modelling |
-| **Software** | Pydantic · APIs · CLI · desktop apps · TypeScript · React · Node.js |
-| **Reliability** | Deterministic identity · provenance · recovery · testing · observability |
-| **Semantic / local AI** | LangChain · RAG · Ollama · semantic metadata |
+| **Finance & quant** | Accounting · reconciliation · tax · FIFO · XIRR · FX attribution · portfolio analytics · Monte Carlo |
+| **Data systems** | Python · Polars · DuckDB · SQLite · SQL · ETL · lazy execution · data contracts |
+| **Analytics & BI** | Power BI · Power Query · Excel · DAX · semantic modelling · analytical marts |
+| **Software engineering** | Pydantic · typed contracts · architecture · CLI · desktop apps · observability · testing |
+| **Analytics products** | NiceGUI · Plotly · Streamlit · ReportLab · python-pptx · XlsxWriter |
+| **Product / full stack** | TypeScript · React · Vue · Node.js · Express · REST · PostgreSQL · MongoDB |
+| **AI / semantics** | LangChain · RAG · Ollama · local LLM workflows · semantic metadata |
+| **Automation** | Python · VBA · xlwings · Power Query · workflow tooling |
 
-> **Chartered Accountancy is the domain lens, not a decorative credential.**  
-> It shows up in how I think about evidence, reconciliation, controls, tax, grain, and whether a number can survive being asked **why**.
+> **Chartered Accountancy is the domain lens, not a decorative credential.** It shows up in how I think about evidence, reconciliation, controls, tax, grain, provenance, and financial semantics.
 
 ---
 
-## 🏆 Tiny GitHub flex
+## 🧠 The recurring pattern
+
+```text
+useful thing
+    ↓
+repetitive/manual friction
+    ↓
+automation
+    ↓
+explicit data model
+    ↓
+explicit semantics
+    ↓
+controls + observability
+    ↓
+somehow a platform 😂
+```
+
+Across finance, analytics, BI, automation, and software, the common thread is **turning messy operational reality into systems that are easier to reason about**.
+
+---
+
+## 🏆 A little GitHub telemetry
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tks18&theme=dracula" alt="Shan.tk GitHub profile summary">
 
-</div>
+<br><br>
 
-<p align="center"><sub>Stats are fun. Projects are the receipts. Mass-ku proof venum. 🔥</sub></p>
+<img src="https://streak-stats.demolab.com?user=tks18&theme=tokyonight-duo&border_radius=5&card_width=450&card_height=180" alt="Shan.tk GitHub streak">
+
+<p><sub>Stats are fun. Projects are the receipts.</sub></p>
+
+</div>
 
 ---
 
@@ -277,12 +223,9 @@ Mass is great. Unnecessary runtime is not. Even the hero needs an editor. 😂
 <a href="https://linkedin.com/in/sudharshan-tk"><img src="https://img.shields.io/badge/LinkedIn-Sudharshan_TK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/tks18"><img src="https://img.shields.io/badge/GitHub-tks18-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://github.com/PyQuery-HQ"><img src="https://img.shields.io/badge/PyQuery-HQ-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="PyQuery HQ"></a>
-<a href="https://github.com/tks18/personal-finance-etl"><img src="https://img.shields.io/badge/Personal_Finance_ETL-Explore-2F855A?style=for-the-badge&logo=duckdb&logoColor=white" alt="Personal Finance ETL"></a>
 
-<br>
+<br><br>
 
 **Finance gave me the questions. Data gave me the structure. Software engineering let me build the answers.**
-
-<sub>*Class konjam. Mass konjam. Kanakku full-ah.* 🔥</sub>
 
 </div>
